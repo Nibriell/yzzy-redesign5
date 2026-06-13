@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YZZY — Ca nou. Telefoane recondiționate premium, garantate 2 ani</title>
+<meta name="description" content="Telefoane recondiționate cu grijă, verificate în detaliu și garantate 2 ani. Prospețimea unui produs nou, fără prețul lui. Retur 30 de zile, livrare 24h.">
+<link rel="stylesheet" href="theme.css?v=1">
+<style>
+.hero{padding:140px 4vw 70px;position:relative;overflow:hidden}
+.hero-glow{position:absolute;top:-20%;left:55%;width:65vw;height:55vw;border-radius:50%;background:radial-gradient(circle,rgba(63,224,164,.1),transparent 62%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:54px;align-items:center;position:relative}
+@media(max-width:1000px){.hero-grid{grid-template-columns:1fr;gap:40px}}
+.kicker{font-family:var(--f-mono);font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:24px;display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:8px;height:8px;background:var(--mint);transform:rotate(45deg)}
+.hero h1{font-family:var(--f-display);font-weight:600;font-size:clamp(3rem,8.5vw,7rem);letter-spacing:-.02em;line-height:1.0}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--mint)}
+.hero-sub{max-width:430px;color:var(--muted);font-size:1.08rem;margin:26px 0 30px}
+.hero-sub b{color:var(--cream);font-weight:500}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.hero-trust{display:flex;gap:22px;flex-wrap:wrap}
+.hero-trust span{font-family:var(--f-mono);font-size:.66rem;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:7px}
+.hero-trust span::before{content:"✓";color:var(--mint)}
+/* card featured premium */
+.feat{background:var(--choc-2);border:1px solid var(--line);border-radius:24px;padding:28px;position:relative;box-shadow:0 50px 90px -50px rgba(0,0,0,.7)}
+.feat .seal-badge{position:absolute;top:-16px;left:28px;display:inline-flex;align-items:center;gap:7px;background:var(--mint);color:var(--choc);font-family:var(--f-mono);font-size:.62rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:7px 14px;border-radius:100px}
+.feat .fimg{height:280px;border-radius:16px;background:var(--panel);display:grid;place-items:center;margin-bottom:18px}
+.feat .fimg img{max-height:250px;max-width:80%;object-fit:contain;mix-blend-mode:multiply}
+.feat h3{font-family:var(--f-display);font-weight:600;font-size:1.45rem;letter-spacing:-.01em;line-height:1.15}
+.feat .fstate{font-family:var(--f-mono);font-size:.66rem;text-transform:uppercase;color:var(--muted);margin:6px 0 16px}
+.feat .ffoot{display:flex;align-items:center;justify-content:space-between;gap:14px;border-top:1px solid var(--line);padding-top:18px}
+.feat .fprice{font-family:var(--f-display);font-weight:600;font-size:1.9rem;letter-spacing:-.02em}
+.feat .fprice s{display:block;font-family:var(--f-mono);font-weight:400;font-size:.7rem;color:var(--muted);letter-spacing:0}
+/* ca nou — verificare */
+.check{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px;align-items:center}
+@media(max-width:900px){.check{grid-template-columns:1fr}}
+.check-visual{background:var(--choc-2);border:1px solid var(--line);border-radius:20px;padding:40px;display:grid;place-items:center;position:relative;overflow:hidden;min-height:340px}
+.check-visual .glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,rgba(63,224,164,.14),transparent 60%)}
+.check-visual img{max-height:280px;mix-blend-mode:multiply;position:relative;z-index:1}
+.check-visual .panel{position:absolute;inset:30px;background:var(--panel);border-radius:14px}
+.cstep{display:flex;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.cstep:last-child{border-bottom:none}
+.cstep .ci{width:34px;height:34px;border-radius:50%;border:1px solid var(--mint);color:var(--mint);display:grid;place-items:center;flex:none;font-size:.95rem;font-weight:700}
+.cstep h4{font-family:var(--f-display);font-weight:600;font-size:1.15rem;margin-bottom:3px;letter-spacing:-.01em}
+.cstep p{color:var(--muted);font-size:.92rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:64px;border-top:1px solid var(--line);padding-top:54px}
+.stat b{font-family:var(--f-display);font-weight:600;font-size:clamp(2.6rem,5vw,4rem);color:var(--mint);display:block;line-height:1;letter-spacing:-.02em}
+.stat span{font-family:var(--f-mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:block;margin-top:10px}
+@media(max-width:760px){.stats{grid-template-columns:1fr;gap:34px}}
+.cat-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.cat{background:var(--choc-2);border:1px solid var(--line);border-radius:var(--radius);padding:24px 20px;text-decoration:none;color:var(--cream);display:flex;flex-direction:column;gap:28px;transition:border-color .3s,transform .3s,background .3s}
+.cat:hover{transform:translateY(-4px);border-color:var(--mint);background:var(--choc-3)}
+.cat .cc{font-family:var(--f-mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.cat h3{font-family:var(--f-display);font-weight:600;font-size:1.3rem;letter-spacing:-.01em}
+.cat .ccount{font-family:var(--f-mono);font-size:.62rem;color:var(--muted)}
+@media(max-width:1000px){.cat-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.cat-grid{grid-template-columns:1fr}}
+.rate-strip{background:var(--choc-2);border:1px solid var(--line);border-radius:22px;padding:42px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;position:relative;overflow:hidden}
+.rate-strip::before{content:"";position:absolute;top:-40%;right:-10%;width:50vw;height:50vw;border-radius:50%;background:radial-gradient(circle,rgba(63,224,164,.1),transparent 60%)}
+.rate-tiles{display:grid;grid-template-columns:repeat(4,minmax(120px,1fr));gap:10px;margin-top:18px;position:relative}
+@media(max-width:1000px){.rate-strip{grid-template-columns:1fr}.rate-tiles{grid-template-columns:repeat(2,1fr)}}
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.tgrid{grid-template-columns:1fr}}
+.tcard{background:var(--choc-2);border:1px solid var(--line);border-radius:var(--radius);padding:30px;display:flex;flex-direction:column;gap:16px}
+.tcard .stars{color:var(--mint);letter-spacing:3px;font-size:.9rem}
+.tcard p{font-family:var(--f-display);font-weight:400;font-size:1.08rem;line-height:1.5;font-style:italic;color:var(--cream)}
+.tcard .who{font-family:var(--f-mono);font-size:.62rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-top:auto}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;background:none;border:none;color:var(--cream);font-family:var(--f-display);font-weight:500;font-size:clamp(1.1rem,2.2vw,1.45rem);text-align:left;padding:26px 0;display:flex;justify-content:space-between;align-items:center;gap:18px;cursor:none;letter-spacing:-.01em}
+.faq-q .ic{flex:none;width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--mint);transition:transform .3s,background .3s,color .3s}
+.faq-item.open .faq-q .ic{transform:rotate(45deg);background:var(--mint);color:var(--choc);border-color:var(--mint)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.22,1,.36,1)}
+.faq-a p{color:var(--muted);padding:0 50px 26px 0;font-size:.96rem}
+.final{padding:120px 4vw;text-align:center;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:70vw;height:50vw;border-radius:50%;background:radial-gradient(circle,rgba(63,224,164,.1),transparent 60%);pointer-events:none}
+.final h2{font-family:var(--f-display);font-weight:600;font-size:clamp(2.6rem,7.5vw,5.5rem);margin-bottom:18px;letter-spacing:-.02em;position:relative}
+.final h2 em{font-style:italic;color:var(--mint)}
+.final p{color:var(--muted);max-width:440px;margin:0 auto 30px;position:relative}
+</style>
+</head>
+<body>
+<nav id="nav"></nav>
+
+<header class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-grid">
+    <div>
+      <div class="kicker">Premium recondiționat</div>
+      <h1 class="display">Ca nou.<br>La <em>jumătate</em><br>de preț.</h1>
+      <p class="hero-sub">Telefoane recondiționate cu grijă, verificate în detaliu și garantate 2 ani. <b>Prospețimea unui produs nou</b>, fără prețul lui.</p>
+      <div class="hero-actions">
+        <a class="btn btn-mint" href="catalog.html">Vezi colecția →</a>
+        <a class="btn btn-ghost" href="vinde.html">Vinde-l pe al tău</a>
+      </div>
+      <div class="hero-trust"><span>Garanție 2 ani</span><span>Retur 30 zile</span><span>Livrare 24h</span></div>
+    </div>
+    <div class="feat reveal in" id="feat"></div>
+  </div>
+</header>
+
+<div class="marq" id="marq" aria-hidden="true"></div>
+
+<section class="check-sec">
+  <div class="sec-head reveal">
+    <h2 class="sec-title">Ce înseamnă <em>ca nou?</em></h2>
+    <span class="sec-num">01 · VERIFICARE</span>
+  </div>
+  <div class="check">
+    <div class="check-visual reveal">
+      <div class="glow"></div>
+      <div class="panel"></div>
+      <img id="checkImg" src="" alt="Telefon recondiționat">
+    </div>
+    <div>
+      <div class="cstep reveal"><span class="ci">✓</span><div><h4>Inspectat în detaliu</h4><p>Fiecare dispozitiv e deschis și verificat de tehnicieni cu peste 13 ani de experiență: baterie, ecran, camere, senzori.</p></div></div>
+      <div class="cstep reveal"><span class="ci">✓</span><div><h4>Recondiționat cu grijă</h4><p>Curățat, igienizat și adus la o stare impecabilă. Atât de bun, încât abia îl deosebești de unul nou.</p></div></div>
+      <div class="cstep reveal"><span class="ci">✓</span><div><h4>Garantat 2 ani</h4><p>Aceeași liniște ca la un produs nou. Plus 30 de zile de retur, dacă te răzgândești.</p></div></div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat reveal"><b data-count="12000" data-suffix="+">0</b><span>dispozitive recondiționate</span></div>
+    <div class="stat reveal"><b data-count="13" data-suffix="+">0</b><span>ani de experiență în service</span></div>
+    <div class="stat reveal"><b data-count="4.9" data-dec="1">0</b><span>rating Google · 470+ recenzii</span></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="sec-head reveal">
+    <h2 class="sec-title">Alege din <em>colecție</em></h2>
+    <span class="sec-num">02 · CATALOG</span>
+  </div>
+  <div class="cat-grid" id="cats"></div>
+</section>
+
+<section style="padding-top:0">
+  <div class="sec-head reveal">
+    <h2 class="sec-title">Proaspăt <em>în stoc</em></h2>
+    <a class="pill" href="catalog.html">Vezi tot →</a>
+  </div>
+  <div class="pgrid" id="newGrid"></div>
+</section>
+
+<section style="padding-top:0">
+  <div class="rate-strip reveal">
+    <div style="position:relative">
+      <span class="sec-num">03 · FINANȚARE</span>
+      <h2 class="sec-title" style="font-size:clamp(1.7rem,3.4vw,2.6rem);margin:14px 0 6px">Plata în rate,<br><em>fără bătăi de cap.</em></h2>
+      <p class="muted" style="max-width:420px;margin-bottom:6px">Credit 100% online, aprobat în câteva minute, prin patru parteneri bancari.</p>
+      <div class="rate-tiles">
+        <a class="partner-tile" href="rate.html#unicredit"><img src="https://yzzy.ro/wp-content/uploads/2025/02/logo-unicredit-contrast-alb-2.jpg" alt="UniCredit Consumer Financing"></a>
+        <a class="partner-tile" href="rate.html#bt"><img src="https://yzzy.ro/wp-content/uploads/2025/02/Logo-Smart-by-BT-Direct-1-300x115.webp" alt="Smart by BT Direct"></a>
+        <a class="partner-tile" href="rate.html#leanpay"><img src="https://yzzy.ro/wp-content/uploads/2025/06/LP-logo-small-300x86.png" alt="LeanPay"></a>
+        <a class="partner-tile" href="rate.html#tbi"><img src="https://yzzy.ro/wp-content/uploads/2025/02/tbi-bank-logo.webp" alt="TBI Bank"></a>
+      </div>
+    </div>
+    <a class="btn btn-mint" href="rate.html" style="position:relative">Vezi finanțarea →</a>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="sec-head reveal">
+    <h2 class="sec-title">Ce spun <em>clienții</em></h2>
+    <span class="sec-num">04 · GOOGLE ★ 4.9</span>
+  </div>
+  <div class="tgrid">
+    <div class="tcard reveal"><span class="stars">★★★★★</span><p>„Telefonul arăta impecabil, ca scos din cutie. Livrare a doua zi și factură cu garanție de 2 ani."</p><span class="who">Andreea M. · iPhone 13 Pro · Suceava</span></div>
+    <div class="tcard reveal"><span class="stars">★★★★★</span><p>„Ezitam să iau recondiționat, dar bateria impecabilă și returul de 30 de zile m-au convins. Merge perfect."</p><span class="who">Raluca D. · MacBook Air · Cluj</span></div>
+    <div class="tcard reveal"><span class="stars">★★★★★</span><p>„Am plătit în rate, aprobat în 10 minute, totul online. A doua zi telefonul era la mine."</p><span class="who">Cristian I. · Galaxy S24 · București</span></div>
+  </div>
+</section>
+
+<section style="padding-top:0" id="faq">
+  <div class="sec-head reveal">
+    <h2 class="sec-title">Întrebări <em>frecvente</em></h2>
+    <span class="sec-num">05 · FAQ</span>
+  </div>
+  <div style="max-width:840px">
+    <div class="faq-item reveal"><button class="faq-q">Ce înseamnă „recondiționat cu grijă"?<span class="ic">+</span></button>
+      <div class="faq-a"><p>Fiecare dispozitiv e deschis, inspectat și testat de tehnicieni cu peste 13 ani de experiență: baterie, ecran, camere, senzori, conectivitate. Apoi e igienizat profesional și adus la o stare ca nouă.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">Cum funcționează garanția de 2 ani?<span class="ic">+</span></button>
+      <div class="faq-a"><p>Exact ca la un produs nou: 24 de luni pentru persoane fizice (12 luni pentru firme și anumite categorii). Orice defect care nu e cauzat de utilizare necorespunzătoare se repară gratuit în service-ul nostru din Suceava.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">Pot da retur dacă nu îmi place?<span class="ic">+</span></button>
+      <div class="faq-a"><p>Da, ai 30 de zile calendaristice de la primire. Produsul trebuie returnat în starea în care l-ai primit, iar banii se rambursează prin transfer bancar în maximum 30 de zile.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">Cum plătesc în rate?<span class="ic">+</span></button>
+      <div class="faq-a"><p>Alegi finanțarea direct din coș: UniCredit Consumer Financing, Smart by BT Direct, LeanPay sau TBI Bank. Aprobarea durează câteva minute, 100% online. Dobânda și DAE sunt stabilite de fiecare finanțator, în funcție de numărul de rate.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">Cât durează livrarea?<span class="ic">+</span></button>
+      <div class="faq-a"><p>De regulă 24 de ore, orientativ 1–3 zile lucrătoare în funcție de zonă. Livrarea e gratuită, prin curier, cu colet asigurat.</p></div></div>
+  </div>
+</section>
+
+<section class="final">
+  <h2 class="display reveal">Răsfață-te cu <em>un upgrade.</em></h2>
+  <p class="reveal">152 de dispozitive ca noi, gata de livrare. Prospețimea unui produs nou te așteaptă.</p>
+  <a class="btn btn-mint reveal" href="catalog.html">Vezi colecția →</a>
+</section>
+
+<footer id="footer"></footer>
+
+<script src="data/catalog.js?v=1"></script>
+<script src="app.js?v=1"></script>
+<script>
+renderNav('index.html');
+renderMarquee(document.getElementById('marq'));
+renderFooter(document.getElementById('footer'));
+
+// featured
+const feat=P.filter(p=>p.cat==='telefoane').find(p=>p.on_sale&&p.regular>p.price)||P.find(p=>p.cat==='telefoane');
+const fsale=feat.on_sale&&feat.regular>feat.price;
+document.getElementById('feat').innerHTML=`
+  <span class="seal-badge">✓ Ca nou${fsale?(' · −'+Math.round((1-feat.price/feat.regular)*100)+'%'):''}</span>
+  <a class="fimg" href="produs.html?id=${feat.id}"><img src="${feat.imgs[0]}" alt="${feat.name}"></a>
+  <h3>${feat.brand} ${feat.name}</h3>
+  <div class="fstate">${feat.condition} · garanție 2 ani · livrare 24h</div>
+  <div class="ffoot">
+    <span class="fprice">${fsale?`<s>${fmtLei(feat.regular)}</s>`:''}${fmtLei(feat.price)}</span>
+    <button class="btn btn-mint" data-add="${feat.id}">Adaugă în coș</button>
+  </div>`;
+document.getElementById('feat').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(b){e.preventDefault();addToCart(b.dataset.add);}});
+
+// imagine verificare
+document.getElementById('checkImg').src=(P.find(p=>p.cat==='telefoane')||P[0]).imgs[0];
+
+// categorii
+document.getElementById('cats').innerHTML=CATS.map((c,i)=>{
+  const n=P.filter(p=>p.cat===c.key).length;
+  return `<a class="cat reveal" href="catalog.html?cat=${c.key}">
+    <span class="cc">0${i+1}</span>
+    <div><h3>${c.label}</h3><span class="ccount">${n} produse →</span></div></a>`;
+}).join('');
+
+// proaspat in stoc
+const newGrid=document.getElementById('newGrid');
+newGrid.innerHTML=P.filter(p=>p.cat==='telefoane').slice(0,4)
+  .concat(P.filter(p=>p.cat==='tablete').slice(0,1),P.filter(p=>p.cat==='laptopuri').slice(0,1),P.filter(p=>p.cat==='smartwatch').slice(0,1),P.filter(p=>p.cat==='accesorii').slice(0,1))
+  .map(cardHTML).join('');
+bindAddButtons(newGrid);
+
+// FAQ
+document.querySelectorAll('.faq-q').forEach(btn=>btn.addEventListener('click',()=>{
+  const item=btn.parentElement,ans=item.querySelector('.faq-a'),open=item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(o=>{o.classList.remove('open');o.querySelector('.faq-a').style.maxHeight=null});
+  if(!open){item.classList.add('open');ans.style.maxHeight=ans.scrollHeight+'px'}
+}));
+
+initReveal();initCounters();
+</script>
+</body>
+</html>
